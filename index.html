@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Utamu Service | Gâteaux personnalisés à Goma</title>
+<meta name="description" content="Imaginez votre gâteau à Goma, quartier Katoyi. Choisissez votre thème et demandez un devis à Utamu Service.">
+<meta property="og:title" content="Utamu Service | Gâteaux personnalisés à Goma">
+<meta property="og:description" content="Trouvez une idée pour votre fête et préparez votre demande de devis à Katoyi.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://imara-kabiona-abel.github.io/utamu-service/partage.jpg">
+<style>
+#idees{padding:42px 7%;text-align:center;background:#f9eddf}
+#idees img{border-radius:22px;margin:24px auto}
+#idees p{margin:12px auto;max-width:720px}
+#idees button{margin:4px}
+
+*{box-sizing:border-box}body{margin:0;background:#fff9ee;color:#731534;font:16px Arial}header,footer,main,section{padding:24px 7%;display:flex;align-items:center;justify-content:space-between;gap:3vw}header{border-bottom:1px solid #eccdcc}strong{font:bold italic 32px Georgia;letter-spacing:-2px}a{color:inherit;text-decoration:none}nav{display:flex;align-items:center;gap:3vw}button,.btn{display:inline-block;border:0;border-radius:40px;padding:16px 24px;background:#99153c;color:white;font:bold 15px Arial;cursor:pointer}button:hover,.btn:hover{background:#69102c}main{padding-block:4vw}
+article{width:48%}figure{width:47%;margin:0;position:relative}img{display:block;width:100%;border-radius:48% 48% 24px 24px}figcaption{position:absolute;right:14px;bottom:12px;background:#fff9ee;padding:5px 10px;border-radius:20px;font-size:12px}small{font:bold 12px Arial;letter-spacing:2px}h1,h2{font:normal clamp(54px,6.6vw,114px)/.99 Georgia;letter-spacing:-.055em;margin:24px 0}i{color:#c42a51}p{max-width:420px;font:18px/1.55 Arial;margin:22px 0 30px;color:#643b40}section{background:#fbd9da;padding-block:60px}h2{font-size:clamp(40px,4vw,72px)}form{width:47%;display:grid;gap:16px}input,textarea{display:block;margin-top:7px;width:100%;padding:14px;border:1px solid #ce939b;border-radius:12px;font:16px Arial;background:#fff9ee;color:inherit}footer{flex-wrap:wrap;padding-block:45px}footer a{text-decoration:underline}output{white-space:pre-line;line-height:1.5}nav a:hover{text-decoration:underline}
+@media(max-width:760px){main,section,footer{display:block;padding-block:36px}
+article,figure,form{width:100%}figure{margin-top:30px}nav a:not(.btn){display:none}strong{font-size:26px}.btn{padding:13px 16px}footer a{display:block;margin-top:16px}h1{font-size:14vw}}
+</style>
+<header>
+<strong>Utamu Service</strong>
+<nav>
+<a href="#idees">Inspirations</a>
+<a href="#devis">Devis</a>
+<a href="#contact">Nous trouver</a>
+<a class="btn" href="tel:+243973172444">Nous appeler ↗</a>
+</nav>
+</header>
+<main>
+<article>
+<small>✦ &nbsp; GOMA · KATOYI</small>
+<h1>Votre fête,<br>
+<i>votre gâteau.</i>
+</h1>
+<p>Un prénom, une passion, une couleur préférée… À Goma, Utamu Service crée des gâteaux personnalisés autour de ce qui vous fait sourire.</p>
+<a class="btn" href="#devis">Imaginer mon gâteau &nbsp; ↓</a>
+</article>
+<figure>
+<img src="gateau.webp" alt="Gâteau rose décoré de cerises et de bougies">
+<figcaption>Photo d’illustration</figcaption>
+</figure>
+</main>
+<div id="idees">
+<small>✦ &nbsp; INSPIRATIONS</small>
+<h2>Quel style vous plaît ?</h2>
+<p>Choisissez une inspiration pour commencer votre demande. Ces images illustrent des idées à adapter avec notre équipe.</p>
+<img loading="lazy" src="idees.webp" alt="Trois idées de gâteaux, avec des fleurs, un avion et du chocolat">
+<button>Fleurs et élégance</button>
+<button>Petits aventuriers</button>
+<button>Tout chocolat</button>
+</div>
+<section id="devis">
+<article>
+<small>✦ &nbsp; SUR MESURE</small>
+<h2>Parlez-nous<br>de votre fête</h2>
+<p>Préparez votre demande, puis copiez-la dans un message sur Facebook. L’équipe vous confirmera le prix et la disponibilité.</p>
+</article>
+<form>
+<label>Date de la fête<input type="date" required>
+</label>
+<label>Nombre de personnes<input type="number" min="1" required placeholder="Ex. 15">
+</label>
+<label>Vos envies<textarea required rows="3" placeholder="Thème, couleurs, parfum, texte à inscrire…">
+</textarea>
+</label>
+<button>Préparer ma demande →</button>
+<output aria-live="polite">
+</output>
+<div hidden id="suite">
+<button type="button" id="copy">Copier le message</button> <a class="btn" href="https://www.facebook.com/p/Utamu-service-61573206061940/" target="_blank" rel="noopener">Ouvrir Facebook ↗</a>
+</div>
+</form>
+</section>
+<footer id="contact">
+<div>
+<strong>Utamu Service</strong>
+<br>
+<br>Goma, quartier Katoyi<br>En face de l’école Maman Sophie Karisimbi (Anamade)</div>
+<a href="tel:+243973172444">0973 172 444</a>
+<a href="tel:+243992907693">0992 907 693</a>
+<a href="https://www.facebook.com/p/Utamu-service-61573206061940/">Facebook ↗</a>
+</footer>
+<script>
+const f=document.forms[0],o=document.querySelector('output'),b=document.querySelector('#copy'),s=document.querySelector('#suite');
+f.oninput=()=>{o.value='';s.hidden=true};
+f.onsubmit=e=>{e.preventDefault();o.value='Bonjour Utamu Service ! Je souhaite un gâteau pour '+f[1].value+' personnes le '+f[0].value.split('-').reverse().join('/')+'. '+f[2].value+'\nQuel serait le prix ? Êtes-vous disponibles à cette date ?';s.hidden=false;b.textContent='Copier le message';s.scrollIntoView({block:'nearest'})};
+b.onclick=async()=>{try{await navigator.clipboard.writeText(o.value);b.textContent='Message copié ✓'}catch{let r=document.createRange();r.selectNodeContents(o);getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Copiez le texte sélectionné'}}
+document.querySelectorAll('#idees button').forEach(btn=>btn.onclick=()=>{
+ const champ=f.querySelector('textarea');
+ champ.value=champ.value.replace(/^Inspiration .+?\n/,'');
+ champ.value='Inspiration « '+btn.textContent+' »\n'+champ.value;
+ f.oninput();location.hash='devis';champ.focus({preventScroll:true});
+});
+f[0].min=new Intl.DateTimeFormat('sv-SE',{timeZone:'Africa/Lubumbashi'}).format(new Date());
+</script>
+</html>
